@@ -1,0 +1,28 @@
+# Description:
+# You are building an "Urgent Task Stack."
+# The logic is based on LIFO (Last In, First Out):
+# The most recent task you add is the most urgent one
+# and must be completed first.
+
+urgent_stack = []
+
+# Add (Push)
+urgent_stack.append("Pay Bills")
+urgent_stack.append("Finish Assignment")
+urgent_stack.append("Buy Groceries")
+print("Urgent Task Stack:", urgent_stack)
+
+# Complete Most Urgent Task (Pop)
+completed = urgent_stack.pop()
+print("Completed Task:", completed)
+
+# Peek (Check Most Urgent Task)
+top_task = urgent_stack[-1]
+print("Most Urgent Task:", top_task)
+
+# Check Empty
+empty = not bool(urgent_stack)
+print("Is Stack Empty:", empty)
+
+# Size
+print("Total Tasks Left:", len(urgent_stack))
